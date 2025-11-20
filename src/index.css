@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+    .animate-scan {
+        animation: scan 3s linear infinite;
+    }
+}
+
+@keyframes scan {
+    0% {
+        transform: translateY(-100%);
+    }
+
+    100% {
+        transform: translateY(100%);
+    }
+}
+
+:root {
+    --color-neon-green: #0f0;
+    --color-dark-bg: #0a0a0a;
+}
+
+body {
+    margin: 0;
+    background-color: var(--color-dark-bg);
+    color: var(--color-neon-green);
+    font-family: 'Courier New', Courier, monospace;
+}
